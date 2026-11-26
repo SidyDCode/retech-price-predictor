@@ -45,30 +45,3 @@ retech-price-predictor/
 ├── tests/                    # 12 tests automatisés (Scraping, SQL, Cleaning, ML, API)
 ├── requirements.txt
 └── README.md
----
-
-## 📈 Analyse Exploratoire des Données (EDA)
-
-L'exploration statistique du jeu de données nettoyé permet d'identifier les principaux facteurs explicatifs du prix de revente (marque, configuration matérielle et état esthétique) :
-
-### Distribution des Prix & Impact de la Marque
-| Distribution des Prix (€) | Prix par Marque (`brand`) |
-| :---: | :---: |
-| ![Distribution des prix](reports/figures/price_distribution.png) | ![Prix par marque](reports/figures/price_by_brand.png) |
-
-### Matrice de Corrélation des Variables
-![Matrice de corrélation](reports/figures/features_correlation.png)
----
-
-## 📊 Dashboard Décisionnel Power BI
-
-Restitution analytique interactive connectée à `data/processed/analytics_powerbi.csv` structurée en trois vues métiers pour piloter la valorisation du parc :
-
-### 1. Vue Globale & Indicateurs Clés (KPI)
-![Vue Globale Power BI](reports/figures/powerbi_overview.png)
-
-### 2. Précision du Modèle IA (Réel vs Prédit)
-![Précision du Modèle Power BI](reports/figures/powerbi_model_accuracy.png)
-
-### 3. Explorateur Détaillé & Opportunités
-![Explorateur Power BI](reports/figures/powerbi_explorer.png)
