@@ -32,7 +32,8 @@ retech-price-predictor/
 ├── models/
 │   └── best_model.joblib     # Pipeline complet (preprocessing + modèle)
 ├── reports/
-│   └── figures/              # Graphiques d'EDA (distributions, boxplots)
+│   ├── figures/              # Graphiques d'EDA & captures du dashboard Power BI
+│   └── retech_dashboard.pbix # Tableau de bord décisionnel multi-pages Power BI
 ├── src/
 │   ├── api/                  # Application FastAPI, endpoints & schémas Pydantic
 │   ├── database/             # Modèles SQLAlchemy & gestion des sessions
@@ -44,3 +45,17 @@ retech-price-predictor/
 ├── tests/                    # 12 tests automatisés (Scraping, SQL, Cleaning, ML, API)
 ├── requirements.txt
 └── README.md
+---
+
+## 📊 Dashboard Décisionnel Power BI
+
+Restitution analytique interactive connectée à `data/processed/analytics_powerbi.csv` structurée en trois vues métiers pour piloter la valorisation du parc :
+
+### 1. Vue Globale & Indicateurs Clés (KPI)
+![Vue Globale Power BI](reports/figures/powerbi_overview.png)
+
+### 2. Précision du Modèle IA (Réel vs Prédit)
+![Précision du Modèle Power BI](reports/figures/powerbi_model_accuracy.png)
+
+### 3. Explorateur Détaillé & Opportunités
+![Explorateur Power BI](reports/figures/powerbi_explorer.png)
